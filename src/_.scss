@@ -1,19 +1,19 @@
 :root {
-  .avatar__44b0c, // dm/chatbar/member
-  .avatar_c19a55, // messages
-  .avatar__07f91, // channel list vc
-  .avatar_d28e10, //settings
-  .overlay__75742:after, //hover overlay
-  .voiceAvatar_f910d0, // call
-  .border_f910d0, // call (speaking)
+  .avatar_XpIUHy, // dm/chatbar/member
+  .avatar_2i8Bfm, // messages
+  .avatar_YUoOxm, // channel list vc
+  .avatar_zNeEEq, //settings
+  .overlay_WRLIGC:after, //hover overlay
+  .voiceAvatar_NdapwK, // call
+  .border_NdapwK, // call (speaking)
   .avatarSpeaking__44b0c // chatbar pfp (speaking)
   {
     border-radius: var(--avatar-radius);
   }
 
-  .mask__44b0c,
-  .wrapper_cc5dd2, // dm call
-  .callAvatarMask_f910d0 {
+  .mask_XpIUHy,
+  .wrapper_hqZPsU, // dm call
+  .callAvatarMask_NdapwK {
     foreignObject {
       mask: unset;
     }
@@ -22,27 +22,27 @@
   //TODO status icons
 
   //modals
-  .horizontalReverse__7c0ba, //leave server bottom
-  .option__66e7e, //server feedback buttons
-  .footer__6c12c //feedback footer
+  .horizontalReverse_hkRWAH, //leave server bottom
+  .option_RJkt6C, //server feedback buttons
+  .footer_bNwrTb //feedback footer
   {
     background-color: var(--background-secondary);
   }
 
   //Tooltips
-  .tooltip_c36707 {
+  .tooltip_3_v8qp {
     background-color: var(--background-secondary-alt);
   }
 
   //Topbar + weird corner of main area
-  .title_c38106,
-  .sidebar__5e434 {
+  .title_3zSH5d,
+  .sidebar_pog62O {
     background-color: var(--background-tertiary);
   }
 
   // Streaming bar + vc status + spotify player
-  .panel__5dec7,
-  .wrapper_e131a9,
+  .panel_8eCwJY,
+  .wrapper_9U6LUN,
   #vc-spotify-player {
     background-color: var(--background-secondary-alt);
   }
@@ -53,13 +53,13 @@
   }
 
   // mentions badge
-  .numberBadge__463b7 {
+  .numberBadge_lMvXrQ {
     background-color: var(--mention-color) !important;
     // animation: var(--disable-animations);
   }
 
   // text
-  .barText__7aaec {
+  .barText_t1P8Sn {
     color: white !important;
   }
 }

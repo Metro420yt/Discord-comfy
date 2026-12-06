@@ -1,45 +1,45 @@
 :root {
   // community
-  .chat_f75fb0 //main pages
+  .chat_z_gUBg //main pages
   {
     background-color: var(--background-primary) !important;
 
     //Channels & Roles / Server Guide + Browse Channels
-    .content_f75fb0,
-    .pageBody__41ed7 {
+    .content_z_gUBg,
+    .pageBody_fTKmdS {
       background-color: var(--background-primary) !important;
 
-      .mainTableContainer__09a38 {
+      .mainTableContainer_-blG2T {
         background-color: var(--background-secondary) !important;
       }
 
       // Choose Your Channels
-      .container_bc0d35 {
+      .container_oQmK1h {
         background-color: var(--background-secondary);
       }
     }
 
     // Header of Channels & Roles
-    .header__0b563 {
+    .header_xTP3zy {
       background-color: var(--background-secondary) !important;
     }
   }
 
-  .prompt__5d7c9, //Customize prompts
-  .channelRow_e4503a, //Channels in browse channels
-  .row_d13feb // Resources
+  .prompt_pHGfKY, //Customize prompts
+  .channelRow_kU9idL, //Channels in browse channels
+  .row_Qo6EL- // Resources
   {
     background-color: var(--background-secondary);
   }
 
   // Mod view
 
-  .container__3a5a1 {
+  .container_4sPjw- {
     background-color: var(--background-primary);
 
-    .innerContainer__3a5a1 {
+    .innerContainer_4sPjw- {
       // Join Method invite code
-      .inviteContainer__23437 {
+      .inviteContainer_wTuOih {
         background-color: var(--background-secondary-alt);
       }
     }
